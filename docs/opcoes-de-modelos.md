@@ -27,7 +27,6 @@ pela assinatura. Um vídeo de 1 min 38 s gastou o equivalente a US$ 0,15 em cré
 | Claude Pro/Max | Sim, para uso pessoal | Pelo Claude Code instalado (`claude -p`), sem chave de API. A política da Anthropic reserva a assinatura para uso do próprio assinante; para atender outras pessoas, use a API. |
 | ElevenLabs | Sim | A chave de API usa os créditos do plano (inclusive o gratuito, sem licença comercial). Música por API só em plano pago. |
 | Google AI Pro (Gemini) | Não | Não dá créditos de API. Imagem e música na API do Gemini não têm camada gratuita em novembro de 2026. |
-| Higgsfield | Não | Os créditos do plano do site não valem na API, que tem saldo separado. |
 | fal.ai | Não há assinatura | Só créditos pré-pagos. |
 
 ## Lista original
@@ -114,6 +113,5 @@ Chaves necessárias (só no `.env` local): `ANTHROPIC_API_KEY`, `GOOGLE_API_KEY`
 - [Best local LLMs for Portuguese 2026](https://www.promptquorum.com/local-llms/best-local-llms-portuguese-language-2026)
 - [Gemini API Free Tier in 2026](https://www.aifreeapi.com/en/posts/google-gemini-api-free-tier)
 - [ElevenLabs pricing 2026: plans, credits, and API](https://www.cartesia.ai/learn/elevenlabs-pricing)
-- [AI Video API Pricing vs Subscriptions (Higgsfield)](https://higgsfield.ai/blog/ai-video-api-pricing-vs-subscriptions)
 - Claude Code: documentação oficial de modo headless, autenticação e termos (code.claude.com)
 - Nomes de modelos conferidos nos SDKs oficiais: `@google/genai` 3.0, `@elevenlabs/elevenlabs-js` 2.77, `@anthropic-ai/sdk` 1.6
